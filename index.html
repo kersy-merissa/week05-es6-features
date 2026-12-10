@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>ES6+ Features</title>
+  </head>
+  <body class="bg-slate-50 text-slate-900">
+    <main class="mx-auto max-w-5xl space-y-8 p-4 md:p-8">
+      <header>
+        <h1 class="text-3xl font-extrabold">Refactor to Modern JavaScript</h1>
+        <p class="mt-1 text-slate-600">Week 5 · Day 3 · Destructuring, spread/rest, template literals and modules</p>
+      </header>
+
+      <!-- PARTS 1 & 2 -->
+      <section class="rounded-xl border bg-white p-5 shadow-sm">
+        <h2 class="text-xl font-bold">Parts 1 &amp; 2: Destructuring and spread/rest drills</h2>
+        <p class="mt-1 text-sm text-slate-600">
+          Output of <code class="rounded bg-slate-100 px-1">src/day3.js</code>. It's also in the browser console,
+          and you can run it with <code class="rounded bg-slate-100 px-1">npm run drills</code>.
+        </p>
+        <pre id="drills-output" class="mt-4 overflow-x-auto rounded-lg bg-slate-900 p-4 text-sm leading-relaxed text-emerald-300"></pre>
+      </section>
+
+      <!-- PART 3 -->
+      <section class="rounded-xl border bg-white p-5 shadow-sm">
+        <h2 class="text-xl font-bold">Part 3: Modules + template literals</h2>
+        <p id="product-summary" class="mt-1 text-sm text-slate-600"></p>
+        <div id="product-grid" class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <!-- EXERCISE 13 -->
+      <section class="rounded-xl border bg-white p-5 shadow-sm">
+        <h2 class="text-xl font-bold">Exercise 13: To-Do app refactored with ES6+</h2>
+        <p class="mt-1 text-sm text-slate-600">Tasks are saved in localStorage, and every update is immutable.</p>
+
+        <form id="todo-form" class="mt-4 flex gap-2">
+          <label for="todo-input" class="sr-only">New task</label>
+          <input
+            id="todo-input"
+            type="text"
+            placeholder="What do you need to do?"
+            autocomplete="off"
+            class="flex-1 rounded border px-3 py-2"
+          />
+          <button type="submit" class="rounded bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-700">Add</button>
+        </form>
+
+        <ul id="todo-list" class="mt-4 space-y-2"></ul>
+
+        <div class="mt-4 flex items-center justify-between text-sm text-slate-600">
+          <span id="todo-count" aria-live="polite"></span>
+          <button id="clear-completed" class="rounded border px-3 py-1 hover:bg-slate-100">Clear completed</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
